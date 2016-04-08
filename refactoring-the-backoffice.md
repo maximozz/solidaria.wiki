@@ -4,4 +4,4 @@
 1. added 'user_id_enc' field int(12) to 'mozz_users' db
 1. added function mozz_user_enc($user_id, $time_created) returns 12 chars
 
-http://solidaria.one/uservalidationbyemail/emailsent --- to inspect
+/uservalidationbyemail/emailsent --- to inspect
