@@ -5,3 +5,4 @@
 1. added function mozz_user_enc($user_id, $time_created) returns 12 chars
 
 /uservalidationbyemail/emailsent --- to inspect
+created backup of 'uservalidationbyemail' plugin
