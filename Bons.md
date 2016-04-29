@@ -1,0 +1,1 @@
+Table `solidaria_one`.`mozz_shares` has been copied to `solidaria_one`.`mozz_bons`.
