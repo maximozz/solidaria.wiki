@@ -2,3 +2,4 @@
 1. created and modified appropriate fields
 1. copied mod\backoffice\pages\backoffice\viewshares.php to mod\newindex\pages\viewbons.php
 1. created function newindex_page_handler($page) in mod\newindex\start.php
+1. copied mod\backoffice\pages\backoffice\createshare.php to mod\newindex\pages\createbon.php
