@@ -1,1 +1,2 @@
 cron/debug/generating.php
+backuped on devhost backup-2016-12-28
